@@ -15,7 +15,7 @@ def run_sender():
 
     # أسماء الملفات الثابتة داخل المستودع
     excel_file = "recipients.xlsx"  # أو recipients.csv
-    pdf_file = "Bewerbung_Kaufmann_El_Habib_Habbaz.pdf"
+    pdf_file = "Bewerbung_Pflegefachfrau_Basma Filali.pdf"
 
     # التحقق من وجود الملفات
     if not os.path.exists(excel_file):
